@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20158: Structural Decomposition and Equity-Optimal Allocation to Close the Health Gap"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20158-close-health-gap-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - lean4
+  - formal-verification
+  - health-equity
+  - social-determinants-of-health
+  - oaxaca-blinder
+  - proportionate-universalism
+  - hlth-20158
