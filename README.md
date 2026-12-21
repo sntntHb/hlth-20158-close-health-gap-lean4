@@ -1,6 +1,7 @@
 # HLTH-20158: Formal Structural Decomposition & Equity-Optimal Allocation to Close the Health Gap (Lean 4)
 
 [![Verify Lean 4](https://github.com/sntntHb/hlth-20158-close-health-gap-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20158-close-health-gap-lean4/actions/workflows/verify-lean4.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25467701.svg)](https://doi.org/10.5281/zenodo.25467701)
 
 Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) resolution of the core structural and equity-allocation questions in **HLTH-20158** (Michael S. Spencer, Karina L. Walters, and John D. Clapp, *"Policy Recommendations for Meeting the Grand Challenge to Close the Health Gap"*, Grand Challenges for Social Work Initiative Policy Brief, 2016/2017, `doi:10.7936/k7p84bfp`).
 
@@ -26,3 +27,9 @@ python3 verify_all.py
 ## Files
 - `CloseHealthGapResolution.lean`: Standalone zero-import Lean 4.36.0 formalization (`HLTH20158` namespace).
 - `verify_all.py`: Independent randomized and exact-rational verification suite.
+
+## Citation
+
+- **Version DOI (v1.0.1):** [10.5281/zenodo.25467701](https://doi.org/10.5281/zenodo.25467701)
+- **Concept DOI (all versions):** [10.5281/zenodo.25467700](https://doi.org/10.5281/zenodo.25467700)
+- **Zenodo Record:** https://zenodo.org/records/25467701
